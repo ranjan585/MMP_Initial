@@ -1,0 +1,6 @@
+@MMP.API_HostAddress = http://localhost:5280
+
+GET {{MMP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
